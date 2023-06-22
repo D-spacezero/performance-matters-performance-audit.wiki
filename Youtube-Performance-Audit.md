@@ -1,4 +1,4 @@
-# Analyseer deze Metrics:
+# Analyseer de Metrics:
 ![Screenshot 2023-06-20 at 22 36 41 copy](https://github.com/D-spacezero/performance-matters-performance-audit/assets/112856412/c1b30d32-c34c-414a-b52c-5fb151a04de4)
 
 
